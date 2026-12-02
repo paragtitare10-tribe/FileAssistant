@@ -1,2 +1,0 @@
-[console_scripts]
-file-assistant = file_assistant.llm_file_assistant:main
