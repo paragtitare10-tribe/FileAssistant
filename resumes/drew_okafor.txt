@@ -1,0 +1,19 @@
+FICTIONAL SAMPLE RESUME
+
+Name: Drew Okafor
+Email: drew.okafor@example.invalid
+Location: Demo City
+
+SUMMARY
+DevOps engineer helping teams improve build pipelines and service operations.
+
+EXPERIENCE
+DevOps Engineer, Sample Cloud Tools (2019-2025)
+- Maintained CI pipelines and deployment automation.
+- Improved service observability with metrics, logs, and dashboards.
+
+SKILLS
+GitHub Actions, Jenkins, Docker, Kubernetes, Linux, monitoring
+
+EDUCATION
+BEng, Systems Engineering, Example University

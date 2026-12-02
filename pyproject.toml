@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "file-assistant"
+version = "0.1.0"
+description = "LLM-assisted resume and filesystem tools"
+requires-python = ">=3.10"
+dependencies = [
+    "openai>=1.0",
+    "pydantic>=2.0",
+    "pypdf>=5.0",
+]
+
+[project.scripts]
+file-assistant = "file_assistant.llm_file_assistant:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

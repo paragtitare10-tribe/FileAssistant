@@ -1,0 +1,19 @@
+FICTIONAL SAMPLE RESUME
+
+Name: Riley Thomas
+Email: riley.thomas@example.invalid
+Location: Sample Harbor
+
+SUMMARY
+Mobile developer delivering cross-platform apps for consumer services.
+
+EXPERIENCE
+Mobile Developer, App Example Co (2022-2025)
+- Shipped app features using Flutter and Dart.
+- Improved offline behavior and integrated service APIs.
+
+SKILLS
+Flutter, Dart, mobile development, REST APIs, Firebase
+
+EDUCATION
+BSc, Software Development, Example College

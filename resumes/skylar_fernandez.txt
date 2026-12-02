@@ -1,0 +1,19 @@
+FICTIONAL SAMPLE RESUME
+
+Name: Skylar Fernandez
+Email: skylar.fernandez@example.invalid
+Location: Example Heights
+
+SUMMARY
+Technical writer who makes developer documentation easier to use.
+
+EXPERIENCE
+Technical Writer, Docs Demo (2020-2025)
+- Created API guides, tutorials, and release notes.
+- Worked with subject matter experts to validate technical instructions.
+
+SKILLS
+Technical writing, API documentation, Markdown, editing, information design
+
+EDUCATION
+BA, Professional Writing, Sample University

@@ -1,0 +1,19 @@
+FICTIONAL SAMPLE RESUME
+
+Name: Quinn Bennett
+Email: quinn.bennett@example.invalid
+Location: Example Grove
+
+SUMMARY
+Business analyst bridging customer needs and software delivery teams.
+
+EXPERIENCE
+Business Analyst, Demo Partners (2021-2025)
+- Facilitated requirements workshops and documented user stories.
+- Analyzed process metrics and coordinated user acceptance testing.
+
+SKILLS
+Requirements analysis, process mapping, stakeholder communication, SQL basics
+
+EDUCATION
+BA, Business Information Technology, Sample College

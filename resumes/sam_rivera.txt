@@ -1,0 +1,19 @@
+FICTIONAL SAMPLE RESUME
+
+Name: Sam Rivera
+Email: sam.rivera@example.invalid
+Location: Example Bay
+
+SUMMARY
+Cloud platform engineer with experience in infrastructure automation.
+
+EXPERIENCE
+Platform Engineer, Cloudy Demo (2021-2025)
+- Maintained containerized services and continuous delivery workflows.
+- Automated infrastructure provisioning and service monitoring.
+
+SKILLS
+AWS, Kubernetes, Terraform, Docker, Linux, CI/CD
+
+EDUCATION
+BEng, Computer Engineering, Demo University

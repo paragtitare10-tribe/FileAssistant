@@ -1,0 +1,19 @@
+FICTIONAL SAMPLE RESUME
+
+Name: Harper Singh
+Email: harper.singh@example.invalid
+Location: Sample Valley
+
+SUMMARY
+Software engineer building data-heavy web services and internal tools.
+
+EXPERIENCE
+Software Engineer, Fictional Data Co (2020-2025)
+- Developed Python services for data import and validation.
+- Built internal dashboards and improved database query performance.
+
+SKILLS
+Python, Django, SQL, Redis, REST APIs, JavaScript
+
+EDUCATION
+BSc, Computer Science, Demo Institute

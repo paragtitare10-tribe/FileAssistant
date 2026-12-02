@@ -1,0 +1,19 @@
+FICTIONAL SAMPLE RESUME
+
+Name: Casey Brooks
+Email: casey.brooks@example.invalid
+Location: Demo Point
+
+SUMMARY
+Product designer creating clear workflows for complex software products.
+
+EXPERIENCE
+Product Designer, Sample Works (2021-2025)
+- Planned user interviews and translated findings into prototypes.
+- Partnered with engineering teams through design handoff and release.
+
+SKILLS
+Product design, prototyping, user research, Figma, accessibility
+
+EDUCATION
+BDes, Interaction Design, Sample Arts College

@@ -1,0 +1,19 @@
+FICTIONAL SAMPLE RESUME
+
+Name: Avery Wilson
+Email: avery.wilson@example.invalid
+Location: Sample Town
+
+SUMMARY
+Security analyst supporting defensive security operations and risk reviews.
+
+EXPERIENCE
+Security Analyst, Safe Demo Group (2021-2025)
+- Reviewed security alerts and helped teams prioritize remediation.
+- Supported access reviews, incident documentation, and security awareness.
+
+SKILLS
+Security operations, risk assessment, SIEM, incident response, documentation
+
+EDUCATION
+BSc, Cybersecurity, Fictional Institute

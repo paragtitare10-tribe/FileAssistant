@@ -1,0 +1,19 @@
+FICTIONAL SAMPLE RESUME
+
+Name: Alex Morgan
+Email: alex.morgan@example.invalid
+Location: Sample City
+
+SUMMARY
+Backend engineer with 6 years of experience building APIs and data services.
+
+EXPERIENCE
+Backend Engineer, Example Systems (2021-2025)
+- Built REST APIs in Python with FastAPI and PostgreSQL.
+- Improved background job reliability and added automated tests.
+
+SKILLS
+Python, FastAPI, PostgreSQL, Docker, pytest, AWS
+
+EDUCATION
+BSc, Computer Science, Sample University

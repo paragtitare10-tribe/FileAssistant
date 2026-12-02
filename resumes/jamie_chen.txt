@@ -1,0 +1,19 @@
+FICTIONAL SAMPLE RESUME
+
+Name: Jamie Chen
+Email: jamie.chen@example.invalid
+Location: Sample Town
+
+SUMMARY
+Frontend developer focused on accessible web applications and design systems.
+
+EXPERIENCE
+Frontend Developer, Demo Studio (2022-2025)
+- Developed responsive interfaces using TypeScript and React.
+- Worked with designers to improve accessibility and component reuse.
+
+SKILLS
+TypeScript, React, CSS, HTML, accessibility, Figma
+
+EDUCATION
+BA, Digital Media, Example College

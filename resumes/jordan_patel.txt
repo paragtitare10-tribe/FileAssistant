@@ -1,0 +1,19 @@
+FICTIONAL SAMPLE RESUME
+
+Name: Jordan Patel
+Email: jordan.patel@example.invalid
+Location: Sample City
+
+SUMMARY
+Machine learning engineer building practical language and ranking systems.
+
+EXPERIENCE
+Machine Learning Engineer, Fictional Labs (2022-2025)
+- Prototyped text classification models and evaluated model quality.
+- Built data preparation pipelines in Python and scikit-learn.
+
+SKILLS
+Python, scikit-learn, NLP, pandas, model evaluation, SQL
+
+EDUCATION
+MSc, Machine Learning, Example Institute

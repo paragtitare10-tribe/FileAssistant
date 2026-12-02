@@ -1,0 +1,19 @@
+FICTIONAL SAMPLE RESUME
+
+Name: Morgan Kim
+Email: morgan.kim@example.invalid
+Location: Example Ridge
+
+SUMMARY
+Quality assurance engineer with a focus on reliable web application releases.
+
+EXPERIENCE
+QA Engineer, Demo Platform (2020-2025)
+- Designed functional and regression test plans for web products.
+- Automated browser checks and documented release risks.
+
+SKILLS
+Test planning, Playwright, Selenium, API testing, bug triage
+
+EDUCATION
+BSc, Information Systems, Fictional University

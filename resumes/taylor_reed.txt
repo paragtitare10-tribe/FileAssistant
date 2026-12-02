@@ -1,0 +1,19 @@
+FICTIONAL SAMPLE RESUME
+
+Name: Taylor Reed
+Email: taylor.reed@example.invalid
+Location: Sample Village
+
+SUMMARY
+Data analyst experienced in turning operational data into clear reporting.
+
+EXPERIENCE
+Data Analyst, Northstar Demo (2020-2025)
+- Created SQL reports and dashboards for product and operations teams.
+- Used Python and pandas to clean recurring data extracts.
+
+SKILLS
+SQL, Python, pandas, Tableau, spreadsheets, data visualization
+
+EDUCATION
+MSc, Applied Statistics, Sample Institute
